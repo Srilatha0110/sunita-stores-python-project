@@ -1,0 +1,5 @@
+loan_id,member,amount,date,reason
+2,M-102,,2026-09-20,amount is not a number: ''
+4,M-104,twenty,2026-08-30,amount is not a number: 'twenty'
+6,M-106,-18000,2026-11-20,amount must be more than 0
+8,M-108,30000,2026/09/01,date is not like 2026-11-18: '2026/09/01'
